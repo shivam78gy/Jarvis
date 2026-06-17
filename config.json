@@ -1,0 +1,12 @@
+{
+  "status": "active",
+  "message": "Update Available",
+  "version": "1.0",
+  "download_url": "https://example.com/app.apk",
+  "key_system": {
+    "enabled": true,
+    "get_key_text": "Click Get Key",
+    "server_status": "online"
+  },
+  "maintenance": false
+}
